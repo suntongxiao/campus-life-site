@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 校园生活分享站</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+    <!-- 页头：站点名称与一句话定位 -->
+    <header class="site-header">
+        <h1 class="site-title">我的校园日常</h1>
+        <p class="site-slogan">河南财经政法大学校园生活分享站：给本校同学看的风景、活动与日常记录</p>
+    </header>
+
+    <!-- 导航栏：五个一级栏目，其中两个带二级下拉菜单 -->
+    <nav class="site-nav">
+        <ul class="clearfix">
+            <li><a href="index.html" class="current">首页</a></li>
+            <li class="has-sub">
+                <a href="pages/news.html">校园动态</a>
+                <ul class="sub-menu">
+                    <li><a href="pages/news.html#activity">活动预告</a></li>
+                    <li><a href="pages/news.html#notice">通知公告</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="pages/life.html">日常分享</a>
+                <ul class="sub-menu">
+                    <li><a href="pages/life.html#study">学习时光</a></li>
+                    <li><a href="pages/life.html#food">食堂推荐</a></li>
+                    <li><a href="pages/life.html#sound">校园声音</a></li>
+                </ul>
+            </li>
+            <li><a href="pages/gallery.html">校园相册</a></li>
+            <li><a href="pages/about.html">关于本站</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体区域：左内容、右侧栏两列浮动布局 -->
+    <main class="main-wrap">
+        <section class="main-content">
+            <h2>欢迎来到我的校园日常</h2>
+            <p>这里是<strong>面向河南财经政法大学在校学生</strong>的校园生活分享站。我用文字和照片记录教学楼、操场、食堂和校园里的四季风景，也整理同学们关心的活动安排，希望它能成为一个小小的校园备忘录。</p>
+
+            <h3>精选推荐</h3>
+            <ul class="card-list clearfix">
+                <li>
+                    <a href="pages/gallery.html#gallery">
+                        <img src="images/school-gate.jpg" alt="河南财经政法大学校门石碑与教学楼" width="1000" height="562">
+                        <span class="card-title">校园地标：校门石碑</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/news.html#activity">
+                        <img src="images/lawn-concert.jpg" alt="明德书院草坪音乐会宣传海报" width="1000" height="750">
+                        <span class="card-title">活动记录：草坪音乐会</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/gallery.html#gallery">
+                        <img src="images/campus-cat.jpg" alt="趴在树干上的三花猫" width="562" height="1000">
+                        <span class="card-title">校园萌宠：三花猫</span>
+                    </a>
+                </li>
+            </ul>
+
+            <h3>最近更新</h3>
+            <ul class="news-list">
+                <li><span class="date">2026-12-15</span><a href="pages/news.html#activity">校园动态：十二月校园活动安排已整理</a></li>
+                <li><span class="date">2026-12-10</span><a href="pages/life.html#food">日常分享：食堂一楼窗口推荐</a></li>
+                <li><span class="date">2026-12-05</span><a href="pages/gallery.html#gallery">校园相册：新增七张校园随拍</a></li>
+            </ul>
+
+            <p><a class="btn" href="pages/about.html#message">去留言板说说你的校园日常</a></p>
+        </section>
+
+        <aside class="side-bar">
+            <div class="side-block">
+                <h3>本站公告</h3>
+                <p>本站为《Web 编程基础》期末大作业，内容均为校园生活记录，持续更新中。</p>
+            </div>
+            <div class="side-block">
+                <h3>热门栏目</h3>
+                <ul class="side-list">
+                    <li><a href="pages/news.html">校园动态</a></li>
+                    <li><a href="pages/life.html">日常分享</a></li>
+                    <li><a href="pages/gallery.html">校园相册</a></li>
+                    <li><a href="pages/about.html">关于本站</a></li>
+                </ul>
+            </div>
+            <div class="side-block">
+                <h3>小贴士</h3>
+                <p>把鼠标放在导航栏的“校园动态”或“日常分享”上，就能展开二级菜单。</p>
+            </div>
+        </aside>
+        <div class="clearfix"></div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>© 2026 校园生活分享站 · 河南财经政法大学软件学院 Web 编程基础期末作业</p>
+        <p class="footer-links">
+            <a href="index.html">首页</a> |
+            <a href="pages/news.html">校园动态</a> |
+            <a href="pages/life.html">日常分享</a> |
+            <a href="pages/gallery.html">校园相册</a> |
+            <a href="pages/about.html">关于本站</a>
+        </p>
+    </footer>
+</div>
+</body>
+</html>

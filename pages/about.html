@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于本站 - 校园生活分享站</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="page">
+    <!-- 页头 -->
+    <header class="site-header">
+        <h1 class="site-title">我的校园日常</h1>
+        <p class="site-slogan">河南财经政法大学校园生活分享站：给本校同学看的风景、活动与日常记录</p>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav class="site-nav">
+        <ul class="clearfix">
+            <li><a href="../index.html">首页</a></li>
+            <li class="has-sub">
+                <a href="news.html">校园动态</a>
+                <ul class="sub-menu">
+                    <li><a href="news.html#activity">活动预告</a></li>
+                    <li><a href="news.html#notice">通知公告</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="life.html">日常分享</a>
+                <ul class="sub-menu">
+                    <li><a href="life.html#study">学习时光</a></li>
+                    <li><a href="life.html#food">食堂推荐</a></li>
+                    <li><a href="life.html#sound">校园声音</a></li>
+                </ul>
+            </li>
+            <li><a href="gallery.html">校园相册</a></li>
+            <li><a href="about.html" class="current">关于本站</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体区域 -->
+    <main class="main-wrap">
+        <section class="main-content">
+            <!-- 面包屑导航 -->
+            <p class="breadcrumb">当前位置：<a href="../index.html">首页</a> &gt; 关于本站</p>
+
+            <h2>关于本站</h2>
+
+            <article>
+                <h3 id="intro">网站简介</h3>
+                <p>“我的校园日常”是一个记录大学生活的小站，面向<strong>河南财经政法大学在校学生</strong>，分享校园风景、活动安排、食堂推荐和日常片段。</p>
+                <p>做这个站的起因很简单：平时随手拍了很多校园照片，也经常被同学问“最近有什么活动”“食堂哪个窗口好吃”，于是想把它们整理到一个页面里，方便自己和同学随时翻看。</p>
+            </article>
+
+            <article>
+                <h3 id="columns">栏目介绍</h3>
+                <p>全站共有五个一级栏目，每个栏目对应一个页面：</p>
+                <ul class="news-list">
+                    <li><span class="date">首页</span>校园概况、精选推荐和最近更新（index.html）</li>
+                    <li><span class="date">校园动态</span>近期活动预告、活动安排表和通知公告（pages/news.html）</li>
+                    <li><span class="date">日常分享</span>自习角落、食堂推荐和校园钟声（pages/life.html）</li>
+                    <li><span class="date">校园相册</span>校园风光短片和七张校园随拍（pages/gallery.html）</li>
+                    <li><span class="date">关于本站</span>网站介绍、栏目说明和留言板（pages/about.html）</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3 id="message">留言板</h3>
+                <p class="form-tip">欢迎给我留言，分享你的校园感受或提出建议。<strong>所有项目均为必填项</strong>，输入框中的浅色文字只是占位提示，开始输入时会自动消失。</p>
+                <form action="#" method="post">
+                    <div class="form-item">
+                        <label for="username">姓名：</label>
+                        <input class="input-box" type="text" id="username" name="username" placeholder="请输入你的姓名" maxlength="20" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="phone">手机号：</label>
+                        <input class="input-box" type="tel" id="phone" name="phone" placeholder="请输入 11 位手机号" pattern="1[3-9][0-9]{9}" title="请输入 11 位手机号，例如 13800138000" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="email">邮箱：</label>
+                        <input class="input-box" type="email" id="email" name="email" placeholder="example@163.com" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="type">留言类型：</label>
+                        <select class="input-box" id="type" name="type" required>
+                            <option value="">请选择留言类型</option>
+                            <option value="suggestion">建议与反馈</option>
+                            <option value="story">校园故事投稿</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-item">
+                        <label for="content">留言内容：</label>
+                        <textarea class="input-box" id="content" name="content" rows="5" maxlength="200" placeholder="写下你想说的话，最多 200 字" required></textarea>
+                    </div>
+                    <div class="form-item form-submit">
+                        <input class="btn" type="submit" value="提交留言">
+                    </div>
+                </form>
+            </article>
+
+            <!-- 返回与上一篇 -->
+            <div class="page-nav">
+                <a href="../index.html">← 返回首页</a>
+                <a href="gallery.html">上一篇：校园相册</a>
+            </div>
+        </section>
+
+        <aside class="side-bar">
+            <div class="side-block">
+                <h3>填写说明</h3>
+                <ul class="side-list">
+                    <li>姓名最多填写 20 个字</li>
+                    <li>手机号需要是 11 位数字</li>
+                    <li>邮箱需要包含 @ 符号和域名</li>
+                    <li>留言内容最多 200 字</li>
+                </ul>
+            </div>
+            <div class="side-block">
+                <h3>小提示</h3>
+                <p>提交前请检查信息是否填写正确，带必填项未填写或格式不对时，浏览器会自动提示。</p>
+                <p>本站是静态课程作业，表单只用于展示页面效果，提交后不会真正保存数据。</p>
+            </div>
+            <div class="side-block">
+                <h3>相关页面</h3>
+                <ul class="side-list">
+                    <li><a href="news.html">查看校园动态</a></li>
+                    <li><a href="life.html">阅读日常分享</a></li>
+                </ul>
+            </div>
+        </aside>
+        <div class="clearfix"></div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>© 2026 校园生活分享站 · 河南财经政法大学软件学院 Web 编程基础期末作业</p>
+        <p class="footer-links">
+            <a href="../index.html">首页</a> |
+            <a href="news.html">校园动态</a> |
+            <a href="life.html">日常分享</a> |
+            <a href="gallery.html">校园相册</a> |
+            <a href="about.html">关于本站</a>
+        </p>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日常分享 - 校园生活分享站</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="page">
+    <!-- 页头 -->
+    <header class="site-header">
+        <h1 class="site-title">我的校园日常</h1>
+        <p class="site-slogan">河南财经政法大学校园生活分享站：给本校同学看的风景、活动与日常记录</p>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav class="site-nav">
+        <ul class="clearfix">
+            <li><a href="../index.html">首页</a></li>
+            <li class="has-sub">
+                <a href="news.html">校园动态</a>
+                <ul class="sub-menu">
+                    <li><a href="news.html#activity">活动预告</a></li>
+                    <li><a href="news.html#notice">通知公告</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="life.html" class="current">日常分享</a>
+                <ul class="sub-menu">
+                    <li><a href="life.html#study">学习时光</a></li>
+                    <li><a href="life.html#food">食堂推荐</a></li>
+                    <li><a href="life.html#sound">校园声音</a></li>
+                </ul>
+            </li>
+            <li><a href="gallery.html">校园相册</a></li>
+            <li><a href="about.html">关于本站</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体区域 -->
+    <main class="main-wrap">
+        <section class="main-content">
+            <!-- 面包屑导航 -->
+            <p class="breadcrumb">当前位置：<a href="../index.html">首页</a> &gt; 日常分享</p>
+
+            <h2>日常分享</h2>
+            <p>这一页记录我在校园里最常去的几个地方：安静的自习角落、食堂里好吃的窗口，还有每天都会听到的校园声音。</p>
+
+            <h3 id="study">学习时光：红砖廊道与自习角落</h3>
+            <p>下课后我最喜欢沿着<strong>教学楼旁的红砖廊道</strong>走一圈。廊道两侧种着树，下午的阳光透过树叶落在地面上，走起来很安静，适合整理课堂笔记。</p>
+            <img class="article-pic-small" src="../images/campus-corridor.jpg" alt="校园里的红砖廊道与远处教学楼" width="665" height="1000">
+            <p>如果需要一个能坐下来学习的地方，图书馆三楼的自习区是我的首选。那里位置比较宽敞，靠近窗户，下午光线很好。<strong>建议上午早点去占座</strong>，考试周人会比较多。</p>
+
+            <h3 id="food">食堂推荐：简单又吃得饱的一餐</h3>
+            <p>食堂一楼的窗口我几乎每周都会去几次。我的固定搭配是<strong>一份米饭、一份青菜、一个鸡腿和一碗紫菜蛋花汤</strong>，价格实惠，吃完也很有精神。</p>
+            <p>如果早上时间紧，我会在二楼买一个玉米和一杯豆浆，带着去教室。小提醒：午餐高峰在 12:00 到 12:30 之间，提前十分钟去能少排很久的队。</p>
+
+            <h3 id="sound">校园声音：课间铃声片段</h3>
+            <p>下面是一段用浏览器直接播放的校园钟声音频，模拟上课前的提示铃声。点击播放按钮就可以试听，也可以拖动进度条。</p>
+            <audio controls preload="metadata">
+                <source src="../media/campus-bell.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放，请升级浏览器后再试。
+            </audio>
+            <p class="media-note">音频说明：校园钟声片段，时长约 14 秒，文件存放在 media 目录中。</p>
+
+            <!-- 返回与上一篇、下一篇 -->
+            <div class="page-nav">
+                <a href="../index.html">← 返回首页</a>
+                <a href="news.html">上一篇：校园动态</a>
+                <a href="gallery.html">下一篇：校园相册 →</a>
+            </div>
+        </section>
+
+        <aside class="side-bar">
+            <div class="side-block">
+                <h3>本页目录</h3>
+                <ul class="side-list">
+                    <li><a href="#study">学习时光</a></li>
+                    <li><a href="#food">食堂推荐</a></li>
+                    <li><a href="#sound">校园声音</a></li>
+                </ul>
+            </div>
+            <div class="side-block">
+                <h3>生活小贴士</h3>
+                <p>在食堂用餐后记得把餐盘放到回收处，给下一位同学留出干净的位置。</p>
+                <p>晚自习结束回宿舍时，可以走有路灯的主路。</p>
+            </div>
+            <div class="side-block">
+                <h3>相关页面</h3>
+                <ul class="side-list">
+                    <li><a href="gallery.html#video">观看校园风光短片</a></li>
+                    <li><a href="about.html#message">分享你的食堂推荐</a></li>
+                </ul>
+            </div>
+        </aside>
+        <div class="clearfix"></div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>© 2026 校园生活分享站 · 河南财经政法大学软件学院 Web 编程基础期末作业</p>
+        <p class="footer-links">
+            <a href="../index.html">首页</a> |
+            <a href="news.html">校园动态</a> |
+            <a href="life.html">日常分享</a> |
+            <a href="gallery.html">校园相册</a> |
+            <a href="about.html">关于本站</a>
+        </p>
+    </footer>
+</div>
+</body>
+</html>
